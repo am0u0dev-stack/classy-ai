@@ -1,0 +1,6 @@
+{
+  "name": "Classy",
+  "description": "دستیار هوشمند درسی Classy - گفت‌وگو با کتاب‌های درسی، آزمون‌ساز و یادداشت‌های تحصیلی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
